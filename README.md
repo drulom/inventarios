@@ -1,0 +1,2 @@
+# inventarios
+registro inventario
